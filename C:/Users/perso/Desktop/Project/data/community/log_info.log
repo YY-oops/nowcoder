@@ -1,0 +1,44 @@
+2025-12-23 06:28:31,552 INFO [main] c.n.c.CommunityApplicationTests [StartupInfoLogger.java:55] Starting CommunityApplicationTests on cursor with PID 1138 (started by ubuntu in /workspace)
+2025-12-23 06:28:31,553 INFO [main] c.n.c.CommunityApplicationTests [SpringApplication.java:651] No active profile set, falling back to default profiles: default
+2025-12-23 06:28:32,001 INFO [main] o.s.d.r.c.RepositoryConfigurationDelegate [RepositoryConfigurationDelegate.java:249] Multiple Spring Data modules found, entering strict repository configuration mode!
+2025-12-23 06:28:32,003 INFO [main] o.s.d.r.c.RepositoryConfigurationDelegate [RepositoryConfigurationDelegate.java:127] Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+2025-12-23 06:28:32,013 INFO [main] o.s.d.r.c.RepositoryConfigurationDelegate [RepositoryConfigurationDelegate.java:187] Finished Spring Data repository scanning in 7ms. Found 0 Elasticsearch repository interfaces.
+2025-12-23 06:28:32,023 INFO [main] o.s.d.r.c.RepositoryConfigurationDelegate [RepositoryConfigurationDelegate.java:249] Multiple Spring Data modules found, entering strict repository configuration mode!
+2025-12-23 06:28:32,023 INFO [main] o.s.d.r.c.RepositoryConfigurationDelegate [RepositoryConfigurationDelegate.java:127] Bootstrapping Spring Data Reactive Elasticsearch repositories in DEFAULT mode.
+2025-12-23 06:28:32,026 INFO [main] o.s.d.r.c.RepositoryConfigurationDelegate [RepositoryConfigurationDelegate.java:187] Finished Spring Data repository scanning in 2ms. Found 0 Reactive Elasticsearch repository interfaces.
+2025-12-23 06:28:32,034 INFO [main] o.s.d.r.c.RepositoryConfigurationDelegate [RepositoryConfigurationDelegate.java:249] Multiple Spring Data modules found, entering strict repository configuration mode!
+2025-12-23 06:28:32,034 INFO [main] o.s.d.r.c.RepositoryConfigurationDelegate [RepositoryConfigurationDelegate.java:127] Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-12-23 06:28:32,041 INFO [main] o.s.d.r.c.RepositoryConfigurationDelegate [RepositoryConfigurationDelegate.java:187] Finished Spring Data repository scanning in 1ms. Found 0 Redis repository interfaces.
+2025-12-23 06:28:33,090 INFO [main] c.n.c.c.WkConfig [WkConfig.java:25] 创建wk图片目录：C:/Users/perso/Desktop/Project/data/wk-images
+2025-12-23 06:28:33,341 INFO [main] o.s.s.c.ThreadPoolTaskExecutor [ExecutorConfigurationSupport.java:181] Initializing ExecutorService 'applicationTaskExecutor'
+2025-12-23 06:28:33,390 INFO [main] o.s.b.a.w.s.WelcomePageHandlerMapping [WelcomePageHandlerMapping.java:58] Adding welcome page template: index
+2025-12-23 06:28:33,741 INFO [main] o.s.d.e.s.VersionInfo [VersionInfo.java:59] Version Spring Data Elasticsearch: 4.0.4.RELEASE
+2025-12-23 06:28:33,742 INFO [main] o.s.d.e.s.VersionInfo [VersionInfo.java:60] Version Elasticsearch Client in build: 7.6.2
+2025-12-23 06:28:33,742 INFO [main] o.s.d.e.s.VersionInfo [VersionInfo.java:61] Version Elasticsearch Client used: 7.6.2
+2025-12-23 06:28:33,968 INFO [main] c.z.h.HikariDataSource [HikariDataSource.java:110] HikariPool-1 - Starting...
+2025-12-23 06:28:35,095 INFO [main] o.q.i.StdSchedulerFactory [StdSchedulerFactory.java:1220] Using default implementation for ThreadExecutor
+2025-12-23 06:28:35,103 INFO [main] o.q.c.SchedulerSignalerImpl [SchedulerSignalerImpl.java:61] Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2025-12-23 06:28:35,103 INFO [main] o.q.c.QuartzScheduler [QuartzScheduler.java:229] Quartz Scheduler v.2.3.2 created.
+2025-12-23 06:28:35,105 INFO [main] c.z.h.HikariDataSource [HikariDataSource.java:110] HikariPool-1 - Starting...
+2025-12-23 06:28:36,109 INFO [main] o.s.s.q.LocalDataSourceJobStore [JobStoreSupport.java:3644] Could not detect database type. Assuming locks can be taken.
+2025-12-23 06:28:36,109 INFO [main] o.s.s.q.LocalDataSourceJobStore [JobStoreSupport.java:672] Using db table-based data access locking (synchronization).
+2025-12-23 06:28:36,112 INFO [main] o.s.s.q.LocalDataSourceJobStore [JobStoreCMT.java:145] JobStoreCMT initialized.
+2025-12-23 06:28:36,112 INFO [main] o.q.c.QuartzScheduler [QuartzScheduler.java:294] Scheduler meta-data: Quartz Scheduler (v2.3.2) 'communityScheduler' with instanceId 'cursor1766471315096'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 5 threads.
+  Using job-store 'org.springframework.scheduling.quartz.LocalDataSourceJobStore' - which supports persistence. and is clustered.
+
+2025-12-23 06:28:36,113 INFO [main] o.q.i.StdSchedulerFactory [StdSchedulerFactory.java:1374] Quartz scheduler 'communityScheduler' initialized from an externally provided properties instance.
+2025-12-23 06:28:36,113 INFO [main] o.q.i.StdSchedulerFactory [StdSchedulerFactory.java:1378] Quartz scheduler version: 2.3.2
+2025-12-23 06:28:36,113 INFO [main] o.q.c.QuartzScheduler [QuartzScheduler.java:2293] JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@5d449307
+2025-12-23 06:28:36,114 INFO [main] c.z.h.HikariDataSource [HikariDataSource.java:110] HikariPool-1 - Starting...
+2025-12-23 06:28:37,117 INFO [main] o.q.c.QuartzScheduler [QuartzScheduler.java:666] Scheduler communityScheduler_$_cursor1766471315096 shutting down.
+2025-12-23 06:28:37,118 INFO [main] o.q.c.QuartzScheduler [QuartzScheduler.java:585] Scheduler communityScheduler_$_cursor1766471315096 paused.
+2025-12-23 06:28:37,600 INFO [main] o.q.c.QuartzScheduler [QuartzScheduler.java:740] Scheduler communityScheduler_$_cursor1766471315096 shutdown complete.
+2025-12-23 06:28:37,603 INFO [main] o.s.s.c.ThreadPoolTaskExecutor [ExecutorConfigurationSupport.java:218] Shutting down ExecutorService 'applicationTaskExecutor'
+2025-12-23 06:28:37,619 INFO [main] o.s.b.a.l.ConditionEvaluationReportLoggingListener [ConditionEvaluationReportLoggingListener.java:136] 
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
